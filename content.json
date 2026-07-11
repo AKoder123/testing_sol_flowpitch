@@ -2,28 +2,36 @@
   "meta": {
     "deckId": "invest-melbourne-board-prep-2026",
     "title": "Invest Melbourne · Advisory Board Interview Preparation",
-    "theme": "invest-editorial"
+    "theme": "invest-melbourne-editorial",
+    "accent": "#c6a337"
   },
   "slides": [
     {
       "type": "title",
-      "eyebrow": "SECTION ONE",
-      "headline": "INVEST MELBOURNE · ADVISORY BOARD Interview Preparation",
-      "subheadline": "City of Melbourne, 2026",
-      "label": "CANDIDATE BRIEF",
-      "name": "Dr. Stephen Rando",
-      "role": "Advisory Board Candidacy",
-      "body": "A preparation brief covering board alignment, credential mapping, anticipated questions, and 2030 strategic contributions for Melbourne's $115 billion investment economy.",
+      "sectionLabel": "SECTION ONE",
+      "kicker": "INVEST MELBOURNE · ADVISORY BOARD",
+      "headline": "Interview Preparation",
+      "metaLine": "City of Melbourne, 2026",
+      "eyebrow": "CANDIDATE BRIEF",
+      "subject": "Dr. Stephen Rando",
+      "descriptor": "Advisory Board Candidacy",
+      "subheadline": "A preparation brief covering board alignment, credential mapping, anticipated questions, and 2030 strategic contributions for Melbourne's $115 billion investment economy.",
       "metrics": [
         { "value": "$115B", "label": "INVESTMENT ECONOMY" },
         { "value": "2030", "label": "STRATEGIC HORIZON" },
         { "value": "Global", "label": "FDI MANDATE" }
       ],
-      "nav": ["BOARD BRIEF", "CREDENTIALS", "INTERVIEW Q&A", "2030 STRATEGY", "DAY-OF ASSETS"],
-      "note": "Open by anchoring the candidacy to investment scale, strategic horizon, and global mandate."
+      "nav": [
+        "BOARD BRIEF",
+        "CREDENTIALS",
+        "INTERVIEW Q&A",
+        "2030 STRATEGY",
+        "DAY-OF ASSETS"
+      ],
+      "note": "Set the frame: this is a preparation brief, not a biography. Bring every answer back to investment, advocacy, and city-scale outcomes."
     },
     {
-      "type": "fit",
+      "type": "purpose",
       "headline": "Board Purpose & Your Fit",
       "subheadline": "The Invest Melbourne Advisory Board exists to attract and shape investment at city scale. Every response, credential and strategic idea you offer tomorrow should map back to one of its five stated purposes.",
       "cards": [
@@ -32,27 +40,23 @@
         { "title": "PURPOSE C", "body": "Provide critical understanding of business, market and industry trends while offering insights for improving strategic business development." },
         { "title": "PURPOSE D", "body": "Advise on ways to streamline business processes and make it easier for the business community to operate in and with the city." }
       ],
-      "sectionLabel": "YOUR OPENING STATEMENT",
-      "quote": "I sit at the intersection of technology governance, investment strategy, and civic leadership — which is precisely where a Board of this kind needs to operate to make Melbourne's $115 billion economy both competitive and durable through 2030 and beyond.",
-      "note": "Use the purposes as the mental map for every answer."
+      "eyebrow": "YOUR OPENING STATEMENT",
+      "quote": "I sit at the intersection of technology governance, investment strategy, and civic leadership — which is precisely where a Board of this kind needs",
+      "note": "Keep the opening statement controlled and direct. It should sound board-ready rather than over-rehearsed."
     },
     {
       "type": "section",
+      "quote": "to operate to make Melbourne's $115 billion economy both competitive and durable through 2030 and beyond.",
+      "supportingLine": "— USE AS YOUR ANCHOR. ADAPT REGISTER, HOLD THE SUBSTANCE.",
       "eyebrow": "WHAT MAKES YOU DISTINCTIVE",
       "headline": "Three Things This Board Does Not Currently Have",
       "subheadline": "Frame these if asked what you'd add. Be direct. The Board panel will respect economy of language.",
-      "quote": "USE AS YOUR ANCHOR. ADAPT REGISTER, HOLD THE SUBSTANCE.",
-      "metrics": [
-        { "value": "01", "label": "RESEARCH FRONTIER" },
-        { "value": "02", "label": "LIVE RELATIONSHIPS" },
-        { "value": "03", "label": "OPERATOR PROXIMITY" }
-      ],
-      "note": "Transition from fit to the three distinctive contributions."
+      "note": "Use this as the transition from fit to contribution. Do not list achievements; position scarce board capabilities."
     },
     {
       "type": "cards",
       "headline": "Three Distinctive Board Contributions",
-      "subheadline": "Use concise, evidence-backed language. Each point should connect to a stated board purpose.",
+      "subheadline": "Translate credentials into capabilities the Board can use immediately.",
       "cards": [
         {
           "eyebrow": "RESEARCH FRONTIER",
@@ -73,14 +77,17 @@
           "body": "Through GSR & Associates and direct fieldwork with manufacturing SMEs, I have current relationships with the $5–50M founder and operator cohort. I can translate Board strategy into language that cohort acts on — and bring their voice back into Board deliberations."
         }
       ],
-      "note": "Deliver the three contributions as crisp value propositions, not biography."
+      "note": "If challenged, return to scarcity: research frontier, active international relationships, and operator proximity."
     },
     {
       "type": "closing",
       "eyebrow": "CLOSING STATEMENT",
-      "headline": "Melbourne's $115 billion investment economy will be defined by those who understood that governance is not the cost of investment — it is the condition of it.",
-      "cta": "Dr. Stephen Rando · Invest Melbourne Advisory Board · City of Melbourne",
-      "note": "Close slowly. Let the final sentence land."
+      "quoteBefore": "Melbourne's $115 billion investment economy will be defined by those who understood that ",
+      "quoteEmphasis": "governance is not the cost of investment — it is the condition of it.",
+      "quoteAfter": "",
+      "footer": "Dr. Stephen Rando · Invest Melbourne Advisory Board · City of Melbourne",
+      "cta": "Hold the substance. Land the frame.",
+      "note": "Pause before the final sentence. The close should feel calm, strategic, and durable."
     }
   ]
 }
