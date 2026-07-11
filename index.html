@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlowPitch · Invest Melbourne</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar" id="topbar">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <div>
+          <strong id="deckTitle">FlowPitch</strong>
+          <small>Editable presentation editor</small>
+        </div>
+      </div>
+      <div class="toolbar-actions" aria-label="Deck controls">
+        <button id="presentBtn" type="button">Present</button>
+        <button id="exportPdfBtn" type="button">Export PDF</button>
+        <button id="downloadJsonBtn" type="button">Download JSON</button>
+        <button id="resetDeckBtn" type="button">Reset Deck</button>
+      </div>
+    </header>
+
+    <main class="editor-shell" id="editorShell">
+      <aside class="rail" aria-label="Slide thumbnails">
+        <div class="rail-actions">
+          <button id="addSlideBtn" type="button" aria-label="Add slide">＋</button>
+          <button id="duplicateSlideBtn" type="button" aria-label="Duplicate slide">⧉</button>
+          <button id="deleteSlideBtn" type="button" aria-label="Delete slide">−</button>
+          <button id="moveUpBtn" type="button" aria-label="Move slide up">↑</button>
+          <button id="moveDownBtn" type="button" aria-label="Move slide down">↓</button>
+        </div>
+        <div id="thumbRail" class="thumb-rail"></div>
+      </aside>
+
+      <section class="canvas-wrap" aria-label="Editable slide canvas">
+        <div class="editor-slide-frame" id="editorFrame">
+          <div id="editorCanvas" class="slide-host"></div>
+        </div>
+      </section>
+
+      <aside class="inspector" aria-label="Slide inspector">
+        <label for="slideType">Slide type</label>
+        <select id="slideType">
+          <option value="title">Title</option>
+          <option value="fit">Board fit</option>
+          <option value="section">Section</option>
+          <option value="cards">Cards</option>
+          <option value="closing">Closing</option>
+          <option value="content">Content</option>
+          <option value="process">Process</option>
+          <option value="beforeAfter">Before/After</option>
+          <option value="proof">Proof</option>
+        </select>
+        <label for="speakerNote">Speaker note</label>
+        <textarea id="speakerNote" rows="10" spellcheck="true"></textarea>
+        <p class="hint" id="storageHint">Edits autosave in this browser.</p>
+      </aside>
+    </main>
+  </div>
+
+  <section id="presenter" class="presenter" aria-live="polite" hidden>
+    <div class="present-progress"><span id="presentProgress"></span></div>
+    <div id="presentStage" class="present-stage"></div>
+    <button id="prevBtn" class="present-nav prev" type="button" aria-label="Previous slide">‹</button>
+    <button id="nextBtn" class="present-nav next" type="button" aria-label="Next slide">›</button>
+    <div id="slideCounter" class="counter"></div>
+    <div class="present-help">Space / arrows to navigate · Esc to exit</div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
